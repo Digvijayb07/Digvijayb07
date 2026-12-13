@@ -1,1 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="65" viewBox="0 0 860 65" role="img" aria-label="Build systems, not just features. Always learning, always iterating."><title>Build systems, not just features. Always learning, always iterating.</title><style>@media (prefers-reduced-motion: reduce) { .motion { display:none } }</style><rect x="1" y="1" width="858" height="63" rx="11" fill="#141827" stroke="#303956" /><text x="22" y="28" font-family="monospace" font-size="16" font-weight="700" fill="#e4e9ff" >BUILD SYSTEMS. NOT JUST FEATURES.</text><text x="22" y="47" font-family="monospace" font-size="12" font-weight="400" fill="#a9b5d5" >Always learning  /  always iterating</text><text x="837" y="37" font-family="monospace" font-size="17" font-weight="600" fill="#7dcfff" text-anchor="end">EOF  &gt;</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-labelledby="title">
+  <title id="title">Understand. Build. Improve. Always learning, always iterating.</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="#10183a"/>
+      <stop offset=".55" stop-color="#17245a"/>
+      <stop offset="1" stop-color="#493c8b"/>
+    </linearGradient>
+    <clipPath id="frame"><path d="M10 0h880v4h6v6h4v100h-4v6h-6v4H10v-4H4v-6H0V10h4V4h6z"/></clipPath>
+  </defs>
+  <style>
+    text { font: bold 28px Consolas, "Liberation Mono", monospace; fill: #ffedce }
+    .small { font-size: 18px; fill: #b8caff; font-weight: normal }
+    @media (max-width: 590px) {
+      text { font-size: 35px }
+      .small { font-size: 26px }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .dream { animation: sleep 4.5s steps(8) infinite }
+      .windows { animation: light 5s steps(4) infinite alternate }
+    }
+    @keyframes sleep {
+      0% { transform: translateY(6px); opacity: .1 }
+      45% { opacity: 1 }
+      100% { transform: translateY(-9px); opacity: .1 }
+    }
+    @keyframes light { from { opacity: .5 } to { opacity: 1 } }
+  </style>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h900v120H0z"/>
+    <path fill="#283477" d="M410 118V97h23V87h15v13h22V80h20V69h18v23h30V67h9v-9h9v9h8v30h14V82h20V62h24V47h31v15h16v22h27V50h13V31h20v32h31V49h27V26h12V18h4v8h14v47h14V55h21V37h19v29h29v54z"/>
+    <path fill="#5e6dbb" d="M494 74h4v6h-4zM546 73h5v7h-5zM602 68h5v5h-5zM712 39h6v5h-6zM793 37h5v5h-5zM803 37h5v5h-5zM803 49h5v5h-5zM863 44h5v6h-5z"/>
+    <path fill="#152150" d="M380 120v-10h28v-7h30v12h27V91h34v10h27V85h31v23h22V94h16V77h29V65h11v-8h6v8h16v34h73V76h43V61h30v30h10V78h14V52h4V37h4v15h8v42h14V76h23V57h20v63z"/>
+    <path class="windows" fill="#ffa980" d="M475 98h5v5h-5zM486 98h5v5h-5zM540 91h6v6h-6zM603 86h6v7h-6zM783 68h5v6h-5zM792 68h5v6h-5zM832 59h5v6h-5zM832 70h5v6h-5zM870 85h5v5h-5zM887 65h5v5h-5z"/>
+    <path fill="#ffdc9a" d="M570 25h3v4h4v3h-4v4h-3v-4h-4v-3h4zM524 14h3v3h-3zM859 12h3v4h4v3h-4v4h-3v-4h-4v-3h4zM758 19h3v3h-3z"/>
+    <path fill="#0d1436" d="M527 105h330v15H527z"/>
+    <path fill="#695eac" d="M527 103h330v4H527z"/>
+    <path fill="#242456" d="M543 107h67v5h-67zM684 107h96v5h-96zM805 107h37v5h-37z"/>
+    <!-- The rooftop cat, asleep on the ledge. -->
+    <g transform="translate(620 39) scale(4)" shape-rendering="crispEdges">
+      <path fill="#0d1235" d="M2 2h2v1h1v1h2v1h4V4h1V3h1V2h2v4h2V5h2V4h3V3h9v1h3v1h2v2h2v2h1v3h2v-2h2v-1h2v1h1v4h-1v1h-2v1h-5v1H2v-1H0v-3h1v-2H0V8h1V6h1Z"/>
+      <path fill="#db6435" d="M14 8h4V6h3V5h12v1h2v1h2v2h1v5h-2v2H14Z"/>
+      <path fill="#fa9140" d="M15 8h3V6h2V5h3V4h7v1h3v1h2v1h1v2h1v3h-4v2H16Z"/>
+      <path fill="#ffc269" d="M18 7V6h2V5h3V4h7v1h-7v1h-2v1z"/>
+      <path fill="#c45535" d="M23 5h2v2h1v2h-2V8h-1zm5 0h2v1h1v3h-2V7h-1zm5 2h2v3h-1V9h-1z"/>
+      <path fill="#ffab59" d="M3 4h1v1h2v1h6V5h1V4h1v3h1v1h1v4h-1v2H3v-1H2v-2H1V8h1V7h1z"/>
+      <path fill="#db6232" d="M3 5h1v1h1v1H3zm10 0h1v2h-2V6h1zM7 6h1v2H7zm3 0h1v2h-1zM1 9h3v1H1zm12 0h3v1h-3z"/>
+      <path fill="#ffe8ae" d="M2 11h4v1h1v-1h3v1h2v-1h3v2h-2v1H4v-1H2zM1 14h2v1h4v1H1zm9 1h2v-1h5v1h2v1h-9z"/>
+      <path fill="#311d40" d="M4 10h1v1h2v-1h1v1H7v1H5v-1H4zm6 0h1v1h2v-1h1v1h-1v1h-2v-1h-1zm-2 2h2v1H8z"/>
+      <path fill="#f28740" d="M20 14h9v-1h7v1h5v-1h1v-2h2v-1h1v4h-2v1h-5v1H20z"/>
+      <path fill="#ac4535" d="M25 14h2v2h-2zm6-1h2v3h-2zm6 1h2v2h-2z"/>
+      <path fill="#ffe1a3" d="M42 11h2v-1h1v3h-3z"/>
+    </g>
+    <path class="dream" fill="#d4e4ff" d="M635 27h12v3h-3v3h-3v3h6v3h-12v-3h3v-3h3v-3h-6zm20-15h16v4h-4v4h-4v4h8v4h-16v-4h4v-4h4v-4h-8z"/>
+    <text x="30" y="53">Understand. Build. Improve.</text>
+    <text x="31" y="86" class="small">Always learning, always iterating.</text>
+  </g>
+</svg>

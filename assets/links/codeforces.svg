@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="36" viewBox="0 0 137 36" role="img">
+  <title>Codeforces</title>
+  <path fill="#314477" d="M0 5h4V1H133v4h4v26h-4v4H4v-4H0z"/>
+  <path fill="#141f43" d="M1 6h4V2H132v4h4v23h-4v4H5v-4H1z"/>
+  <g transform="translate(13 8) scale(0.8333333333333334)" fill="#82dcff"><path d="M4.5 7.5C5.328 7.5 6 8.172 6 9v10.5c0 .828-.672 1.5-1.5 1.5h-3C.673 21 0 20.328 0 19.5V9c0-.828.673-1.5 1.5-1.5h3zm9-4.5c.828 0 1.5.672 1.5 1.5v15c0 .828-.672 1.5-1.5 1.5h-3c-.827 0-1.5-.672-1.5-1.5v-15c0-.828.673-1.5 1.5-1.5h3zm9 7.5c.828 0 1.5.672 1.5 1.5v7.5c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5V12c0-.828.672-1.5 1.5-1.5h3z"/></g>
+  <text x="40" y="23" fill="#edf1ff" font-family="Consolas,Liberation Mono,monospace" font-size="14" font-weight="bold">Codeforces</text>
+</svg>

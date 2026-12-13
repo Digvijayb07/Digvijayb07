@@ -1,53 +1,72 @@
-<!-- Digvijay B / Tokyo Night. Local vector artwork + live public widgets. -->
-<div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Digvijay B — Computer Engineering student, exploring backend engineering, AI and developer tooling. Open to internships." />
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Digvijay B — Computer Engineering student, open to internships" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/digvijayb07"><img src="assets/links/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://x.com/Digvijayb07"><img src="assets/links/x.svg" alt="X" /></a>
+  <a href="https://leetcode.com/u/digvijayb07/"><img src="assets/links/leetcode.svg" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/digvijayb07"><img src="assets/links/codechef.svg" alt="CodeChef" /></a>
+  <a href="https://codeforces.com/profile/Digvijayb07"><img src="assets/links/codeforces.svg" alt="Codeforces" /></a>
+</p>
+
+I build **backend systems** and **AI applications**. Right now, I’m working on **developer tools** that make unfamiliar codebases easier to explore.
+
+## <img src="assets/work.svg" width="24" alt="" /> Selected projects
+
+### <img align="right" src="assets/repolens.webp" width="24%" alt="" /> RepoLens <img src="assets/in-progress.svg" width="92" alt="In progress" />
+
+RepoLens scans a repository for source files and collects their metadata. File filters and scan limits let you control how much it reads.
+
+`Python` &nbsp; **10 scanner tests passing.** AI analysis comes next.
+
+### <a href="https://github.com/Digvijayb07/InterviewIQ"><img align="right" src="assets/interviewiq.webp" width="24%" alt="InterviewIQ source" /></a> [InterviewIQ](https://github.com/Digvijayb07/InterviewIQ)
+
+Compare your résumé with a job description to spot skill gaps and practice interview questions tailored to the role.
+
+`React` `Node.js` `Gemini` &nbsp; [Live&nbsp;demo&nbsp;↗](https://interviewiq-ruby.vercel.app/)
+
+### <a href="https://github.com/Digvijayb07/Banking-System"><img align="right" src="assets/banking.webp" width="24%" alt="Banking System API source" /></a> [Banking System API](https://github.com/Digvijayb07/Banking-System)
+
+This API records both sides of a transfer in a ledger. Idempotency keys keep a retried request from moving money twice.
+
+`Node.js` `Express` `MongoDB` &nbsp; [Source&nbsp;↗](https://github.com/Digvijayb07/Banking-System)
+
+[Browse all repositories →](https://github.com/Digvijayb07?tab=repositories)
+
+## <img src="assets/tools.svg" width="24" alt="" /> My toolkit
+
+I’m studying **system design**, **agentic AI**, **cloud computing**, and **data structures and algorithms** (DSA).
+
+<img src="assets/stack.svg" width="100%" alt="Code and APIs — Python, JavaScript, C++, Node.js, Express, FastAPI, pytest. Frontend — HTML, CSS, React, Next.js, React Router, Tailwind CSS. Data and cloud — MongoDB, MySQL, PostgreSQL, Supabase, Google Cloud, Vercel. Developer tools — Git, GitHub, Postman, npm, Nodemon, PowerShell, Unity." />
+
+## <img src="assets/activity-title.svg" width="24" alt="" /> Activity &amp; algorithms
+
+<a href="https://github.com/Digvijayb07"><img src="assets/activity.svg" width="100%" alt="GitHub contributions, commits, pull requests, current and longest streaks, and the past year’s contribution calendar" /></a>
+
+<details>
+  <summary>Watch the contribution snake</summary>
+  <p align="center">
+    <a href="https://github.com/Digvijayb07"><img src="assets/snake.svg" width="100%" alt="A pixel snake collects my GitHub contributions" /></a>
+  </p>
+</details>
+
+<p align="center">
+  <a href="https://leetcode.com/u/digvijayb07/"><img src="https://leetcard.jacoblin.cool/digvijayb07?colors=111936,283864,fff2dc,bac9ed,ffb262,64e0c2,ffbd68,ff8094&amp;ext=heatmap&amp;font=Fira%20Code&amp;radius=12&amp;border=0&amp;animation=false" width="500" alt="LeetCode problems solved by difficulty and submission heatmap" /></a>
   <br/>
-  <a href="https://linkedin.com/in/digvijayb07"><img src="https://img.shields.io/badge/LinkedIn-24283B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=7AA2F7" alt="LinkedIn" /></a>
-  <a href="https://x.com/Digvijayb07"><img src="https://img.shields.io/badge/X-24283B?style=for-the-badge&amp;logo=x&amp;logoColor=C0CAF5" alt="X" /></a>
-  <a href="https://leetcode.com/u/digvijayb07/"><img src="https://img.shields.io/badge/LeetCode-24283B?style=for-the-badge&amp;logo=leetcode&amp;logoColor=E0AF68" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/digvijayb07"><img src="https://img.shields.io/badge/CodeChef-24283B?style=for-the-badge&amp;logo=codechef&amp;logoColor=C0CAF5" alt="CodeChef" /></a>
-  <a href="https://codeforces.com/profile/Digvijayb07"><img src="https://img.shields.io/badge/Codeforces-24283B?style=for-the-badge&amp;logo=codeforces&amp;logoColor=7DCFFF" alt="Codeforces" /></a>
-  <br/><br/>
-  <img src="assets/terminal.svg" width="100%" alt="About me: backend and AI engineering, system design, cloud and agentic AI. Currently building RepoLens, a Python repository analysis toolkit; initial scanner has ten passing tests." />
-</div>
-<br/>
+  <a href="https://leetcode.com/u/digvijayb07/">LeetCode</a> · <a href="https://www.codechef.com/users/digvijayb07">CodeChef</a> · <a href="https://codeforces.com/profile/Digvijayb07">Codeforces</a>
+</p>
 
-<!-- Featured work: each visual card is a link. RepoLens is featured in the terminal until its public URL is confirmed. -->
-<div align="center">
-  <img src="assets/work.svg" width="100%" alt="Selected builds" />
-  <a href="https://github.com/Digvijayb07/InterviewIQ"><img src="assets/interviewiq.svg" width="49%" alt="InterviewIQ — AI interview preparation, resume analysis and skill gaps; React, Node.js, Gemini. View repository." /></a>
-  <a href="https://github.com/Digvijayb07/Banking-System"><img src="assets/banking.svg" width="49%" alt="Banking System API — ledger-based transfers, transactions and idempotency; Node.js, Express, MongoDB. View repository." /></a>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Understand. Build. Improve. Always learning, always iterating." />
   <br/>
-  <a href="https://interviewiq-ruby.vercel.app/"><img src="https://img.shields.io/badge/InterviewIQ_live_demo-24283B?style=flat-square&amp;logo=vercel&amp;logoColor=BB9AF7" alt="InterviewIQ live demo" /></a>
-  <a href="https://github.com/Digvijayb07?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-24283B?style=flat-square&amp;logo=github&amp;logoColor=7DCFFF" alt="All repositories" /></a>
-</div>
-<br/>
+  <img src="https://komarev.com/ghpvc/?username=Digvijayb07&amp;label=PROFILE%20VIEWS&amp;color=414f8b&amp;style=flat-square" alt="Profile views" />
+</p>
 
-<div align="center">
-  <img src="assets/stack.svg" width="100%" alt="The toolkit — languages, frameworks and developer tools" />
-  <br/><br/>
-  <img width="83%" src="https://skillicons.dev/icons?i=cpp,py,js,html,css,react,nextjs,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,supabase,gcp,vercel,git,github,postman,npm,powershell,unity&amp;theme=dark&amp;perline=8" alt="C++, Python, JavaScript, HTML, CSS, React, Next.js, Tailwind, Node.js, Express, FastAPI, MongoDB, MySQL, PostgreSQL, Supabase, Google Cloud, Vercel, Git, GitHub, Postman, npm, PowerShell, Unity" />
-  <br/>
-  <img src="https://img.shields.io/badge/pytest-24283B?style=flat-square&amp;logo=pytest&amp;logoColor=7DCFFF" alt="pytest" />
-  <img src="https://img.shields.io/badge/React_Router-24283B?style=flat-square&amp;logo=reactrouter&amp;logoColor=F7768E" alt="React Router" />
-  <img src="https://img.shields.io/badge/Nodemon-24283B?style=flat-square&amp;logo=nodemon&amp;logoColor=9ECE6A" alt="Nodemon" />
-</div>
-<br/>
-
-<div align="center">
-  <img src="assets/activity-title.svg" width="100%" alt="Activity and algorithms" />
-  <a href="https://github.com/Digvijayb07"><img src="assets/activity.svg" width="100%" alt="GitHub contribution dashboard with contributions, commits, pull requests, streaks and calendar" /></a>
-  <a href="https://github.com/Digvijayb07"><img src="assets/snake.svg" width="100%" alt="Animated GitHub contribution snake" /></a>
-  <br/><br/>
-  <a href="https://leetcode.com/u/digvijayb07/"><img width="66%" src="https://leetcard.jacoblin.cool/digvijayb07?theme=nord&amp;ext=heatmap&amp;font=Fira%20Code" alt="LeetCode problem-solving statistics and submission heatmap" /></a>
-  <br/>
-  <a href="https://www.codechef.com/users/digvijayb07">CodeChef</a> · <a href="https://codeforces.com/profile/Digvijayb07">Codeforces</a>
-</div>
-<br/>
-
-<div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Build systems, not just features. Always learning, always iterating." />
-  <img src="https://komarev.com/ghpvc/?username=Digvijayb07&amp;label=PROFILE%20VIEWS&amp;color=414868&amp;style=flat-square" alt="Profile views" />
-</div>
-
-<!-- Credits: original local SVG design; Skill Icons (tandpfun/skill-icons), Shields.io, LeetCode Stats Card (JacobLinCool), Platane/snk, Komarev. GitHub contribution dashboard is generated from GitHub GraphQL by scripts/refresh_activity.py. -->
+<!--
+  Icons from https://github.com/devicons/devicon (see assets/DEVICON-LICENSE)
+  and https://github.com/simple-icons/simple-icons.
+  Activity generated by scripts/refresh_activity.py and https://github.com/Platane/snk.
+  LeetCode card by https://github.com/JacobLinCool/LeetCode-Stats-Card.
+  View counter by https://github.com/antonkomarev/github-profile-views-counter.
+-->

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="18" viewBox="0 0 92 18" role="img">
+  <title>In progress</title>
+  <path fill="#103841" d="M0 3h3V0h86v3h3v12h-3v3H3v-3H0z"/>
+  <path fill="#77e6cb" d="M6 6h6v6H6z"/>
+  <text x="17" y="13" fill="#9ff3dc" font-family="Consolas,Liberation Mono,monospace" font-weight="bold" font-size="10.5">IN PROGRESS</text>
+</svg>

@@ -21,14 +21,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PROFILE_LOGIN: ${{ github.repository_owner }}
         run: python3 scripts/refresh_activity.py
-      - name: Generate Tokyo Night contribution snake
+      - name: Generate rooftop contribution snake
         id: snake
         continue-on-error: true
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/snake.svg?palette=github-dark&color_snake=%23bb9af7&color_dots=%23262d44,%23354775,%23536eb0,%237aa2f7,%23bb9af7
+            assets/snake.svg?palette=github-dark&color_snake=%2377e6cb&color_dots=%23243359,%234969ad,%2388a5ff,%23ce9dff,%23ffbc77
       - name: Commit generated artwork
         run: |
           git config user.name 'github-actions[bot]'

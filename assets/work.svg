@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="42" viewBox="0 0 860 42" role="img" aria-label="Selected builds"><title>Selected builds</title><style>@media (prefers-reduced-motion: reduce) { .motion { display:none } }</style><rect x="0" y="0" width="860" height="42" rx="8" fill="#141827" stroke="none" /><text x="2" y="17" font-family="monospace" font-size="12" font-weight="600" fill="#7dcfff" letter-spacing="1.5">01  /</text><text x="43" y="23" font-family="Verdana, DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#e4e9ff" >Selected builds</text><text text-anchor="end" x="858" y="19" font-family="monospace" font-size="12" font-weight="600" fill="#a9b5d5" letter-spacing="1.5">PROJECTS / SOURCE</text><path d="M2 35H858" stroke="#303956"/><path d="M2 35H89" stroke="#7dcfff" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 -1.5 16 16" shape-rendering="crispEdges">
+  <path fill="#7e462c" d="M1 3h6v1h1v1h7v1h1v7h-1v1H1v-1H0V4h1z"/>
+  <path fill="#ff9a45" d="M1 4h5v1h1v1h8v6H1z"/>
+  <path fill="#fff0ca" d="M3 6h10v5H3z"/>
+  <path fill="#ed862e" d="M1 8h7V7h7v6H1z"/>
+  <path fill="#ffc75e" d="M1 8h7V7h7v4h-1v1H1z"/>
+  <path fill="#ffe690" d="M1 8h7v1H1zm7-1h7v1H8z"/>
+</svg>
