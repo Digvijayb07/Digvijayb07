@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="208" viewBox="0 0 900 208" role="img" aria-labelledby="title description">
+  <title id="title">Digvijay’s learning notes</title>
+  <desc id="description">An orange tabby types cat ~/learning.md. I’m learning system design, agentic AI, cloud computing, and data structures and algorithms (DSA).</desc>
+  <style>
+    text { fill: #e4eaff; font: 22px Consolas, "Liberation Mono", monospace }
+    .caption { fill: #c8d0e8; font-size: 16px }
+    .mint { fill: #79efcb }
+    .command { font-weight: bold; fill: #ffc488 }
+    .file { fill: #c1adff }
+    .compact, .typing { display: none }
+    @media (max-width: 600px) {
+      .caption { font-size: 24px }
+      .wide { display: none }
+      .compact { display: inline }
+      .compact text { font-size: 34px }
+      .prompt { transform: translate(24px, 61px) scale(1.55) }
+    }
+    /* Default frame shows the whole note. Replay the command after a reading pause. */
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation: type 12s infinite }
+      .typing { display: inline; animation: type 12s infinite, active 12s steps(1) infinite }
+      .output { animation: print 12s ease-in-out infinite }
+      .next { animation: ready 12s steps(1) infinite }
+      .cursor { animation: blink 1.1s steps(1) infinite }
+      .eyes { animation: blink-eyes 5.3s steps(1) infinite }
+      .left { animation: tap 1.7s steps(1) infinite }
+      .right { animation: tap 1.7s steps(1) -.55s infinite }
+      .heart { animation: float 3s steps(5) infinite alternate }
+      .glint { animation: shine 2.3s ease-in-out infinite alternate }
+    }
+    @keyframes type {
+      0%, 73% { transform: translateX(0); animation-timing-function: steps(1) }
+      74%, 76% { transform: translateX(-204px); animation-timing-function: steps(17) }
+      91%, 100% { transform: translateX(0) }
+    }
+    @keyframes active { 0%, 93% { opacity: 0 } 74% { opacity: 1 } }
+    @keyframes ready { 0%, 93% { opacity: 1 } 74% { opacity: 0 } }
+    @keyframes print { 0%, 73%, 95% { opacity: 1 } 76%, 92% { opacity: .64 } }
+    @keyframes blink { 55% { opacity: 0 } }
+    @keyframes blink-eyes { 0%, 38%, 81% { opacity: 1 } 35%, 79% { opacity: 0 } }
+    @keyframes tap { 0%, 17%, 40% { transform: translateY(0) } 10%, 33% { transform: translateY(1px) } }
+    @keyframes float { from { transform: translateY(1px) } to { transform: translateY(-2px) } }
+    @keyframes shine { from { opacity: .25 } to { opacity: 1 } }
+  </style>
+  <defs>
+    <linearGradient id="screen">
+      <stop stop-color="#0b1021"/>
+      <stop offset=".65" stop-color="#0d1226"/>
+      <stop offset="1" stop-color="#151b3a"/>
+    </linearGradient>
+    <clipPath id="line"><rect class="reveal" width="204" height="30"/></clipPath>
+    <g id="shell" class="mint">
+      <text class="mint" y="21">~</text>
+      <path d="M24 5h5l7 8-7 8h-5l7-8z"/>
+    </g>
+  </defs>
+  <!-- Window chrome -->
+  <rect x="1" y="1" width="898" height="206" rx="13" fill="url(#screen)" stroke="#344166" stroke-width="2"/>
+  <path d="M2 14Q2 2 14 2H886Q898 2 898 14V40H2Z" fill="#1c2543"/>
+  <path d="M2 40H898" stroke="#344166"/>
+  <circle cx="25" cy="21" r="6" fill="#ff777b"/>
+  <circle cx="46" cy="21" r="6" fill="#ffd177"/>
+  <circle cx="67" cy="21" r="6" fill="#70e7b2"/>
+  <text class="caption" x="450" y="27" text-anchor="middle">digvijay@rooftop:~</text>
+  <path d="M831 21h14m-7-7v14m20-13h16m-16 6h16m-16 6h16" stroke="#abb5d5" stroke-width="2"/>
+  <!-- 17 characters, 12 units per character. The clip and caret move together. -->
+  <g class="prompt" transform="translate(28 54)">
+    <use xlink:href="#shell"/>
+    <g transform="translate(49 0)">
+      <text y="21" textLength="204" lengthAdjust="spacingAndGlyphs" clip-path="url(#line)"><tspan class="command">cat</tspan><tspan class="file"> ~/learning.md</tspan></text>
+      <rect class="typing mint" x="205" y="3" width="11" height="22"/>
+    </g>
+  </g>
+  <g class="output">
+    <g class="wide">
+      <path fill="#79efcb" d="M29 99h10v10H29z"/>
+      <text x="52" y="111">System design</text>
+      <path fill="#c1adff" d="M29 133h10v10H29z"/>
+      <text x="52" y="145">Agentic AI</text>
+      <path fill="#83caff" d="M270 99h10v10h-10z"/>
+      <text x="293" y="111">Cloud computing</text>
+      <path fill="#ffc488" d="M270 133h10v10h-10z"/>
+      <text x="293" y="145">Data structures &amp; algorithms</text>
+      <g class="next">
+        <use xlink:href="#shell" x="28" y="161"/>
+        <rect class="cursor mint" x="77" y="164" width="12" height="22"/>
+      </g>
+    </g>
+    <g class="compact">
+      <path fill="#79efcb" d="M27 118h15v15H27z"/>
+      <text x="59" y="137">System design</text>
+      <path fill="#c1adff" d="M27 163h15v15H27z"/>
+      <text x="59" y="182">Agentic AI</text>
+      <path fill="#83caff" d="M350 118h15v15h-15z"/>
+      <text x="382" y="137">Cloud computing</text>
+      <path fill="#ffc488" d="M350 163h15v15h-15z"/>
+      <text x="382" y="182">DSA</text>
+    </g>
+  </g>
+
+  <!-- Rooftop tabby typing at a laptop, on a four-unit pixel grid. -->
+  <g transform="translate(690 56) scale(4)" shape-rendering="crispEdges">
+    <path fill="#080e23" d="M3 31h41v2H3z"/>
+    <path class="glint" fill="#a6aaff" d="M5 13h1v2h2v1H6v2H5v-2H3v-1h2zM42 7h1v2h2v1h-2v2h-1v-2h-2V9h2z"/>
+    <path class="heart" fill="#ff829e" d="M3 4h2v1h1V4h2v1h1v2H8v1H7v1H6v1H5V9H4V8H3V7H2V5h1z"/>
+    <!-- Tail -->
+    <path fill="#c7593e" d="M30 30h7v-2h2v-7h1v-3h2v-2h3v1h1v4h-2v2h-1v6h-1v2h-2v1H30z"/>
+    <path fill="#ffab5b" d="M36 29h3v-8h1v-3h2v-2h3v3h-2v2h-1v5h-3v-2h3v4h-2v2h-4z"/>
+    <path fill="#ffe2af" d="M41 18h1v-2h3v3h-4z"/>
+    <!-- Ears, fur and stripes -->
+    <path fill="#dc6940" d="M13 2h2v1h2v1h2v1h9V4h2V3h2V2h2v8h1v3h1v5h-1v2h-2v1H14v-1h-2v-2h-1v-5h1v-3h1z"/>
+    <path fill="#ffad5e" d="M13 2h2v1h2v1h2v1h9V4h2V3h2V2h2v9h1v6h-2v2H14v-2h-2v-6h1z"/>
+    <path fill="#ff8784" d="M14 4h1v1h1v1h1v1h-2v2h-1zM33 4h-1v1h-1v1h-1v1h2v2h1z"/>
+    <path fill="#c95c36" d="M20 5h2v3h-2zm3 0h2v4h-2zm3 0h2v3h-2zM12 12h3v1h-3zm0 3h3v1h-3zm20-3h3v1h-3zm0 3h3v1h-3z"/>
+    <path fill="#fff0c5" d="M16 17h4v-1h2v-1h3v1h2v1h4v4H16z"/>
+    <path fill="#2c1d38" d="M17 14h3v1h-3zm10 0h3v1h-3zm-5 1h3v1h-1v1h-1v-1h-1z"/>
+    <g class="eyes">
+      <path fill="#2c1d38" d="M17 11h3v3h-3zm10 0h3v3h-3z"/>
+      <path fill="#fff" d="M17 11h1v1h-1zm10 0h1v1h-1z"/>
+    </g>
+    <!-- Paws above a slate-blue lid -->
+    <path fill="#576890" d="M10 20h27v8h-1v2H11v-2h-1z"/>
+    <path fill="#2a3967" d="M11 21h25v7h-1v2H12v-2h-1z"/>
+    <path fill="#9aa9d6" d="M8 30h31v1h-1v1H9v-1H8z"/>
+    <path fill="#79efcb" d="M20 23h1v1h-1v1h-1v1h1v1h1v1h-1v-1h-1v-1h-1v-1h1v-1h1zM27 23h-1v1h1v1h1v1h-1v1h-1v1h1v-1h1v-1h1v-1h-1v-1h-1zM24 23h1v2h-1v2h-1v1h-1v-2h1v-2h1z"/>
+    <path class="left" fill="#ffe3ad" d="M14 18h4v1h1v2h-6v-2h1z"/>
+    <path class="right" fill="#ffe3ad" d="M29 18h4v1h1v2h-6v-2h1z"/>
+  </g>
+</svg>

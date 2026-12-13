@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1086" height="362" viewBox="0 0 1086 362" role="img" aria-labelledby="name role">
   <title id="name">Digvijay B</title>
-  <desc id="role">Computer Engineering student, open to internships. An orange cat sits at a rooftop computer under a crescent moon.</desc>
+  <desc id="role">Computer Engineering student, open to internships. An orange cat at a rooftop computer turns to look at you under a crescent moon.</desc>
   <style>
     text { font-family: Consolas, 'Liberation Mono', Menlo, monospace }
     .compact { display: none }
@@ -9,12 +9,81 @@
       .compact { display: inline }
     }
     @media (prefers-reduced-motion: no-preference) {
+      #word path { animation: ripple 6s steps(5) infinite }
+      #word path:nth-child(2) { animation-delay: .11s }
+      #word path:nth-child(3) { animation-delay: .22s }
+      #word path:nth-child(4) { animation-delay: .33s }
+      #word path:nth-child(5) { animation-delay: .44s }
+      #word path:nth-child(6) { animation-delay: .55s }
+      #word path:nth-child(7) { animation-delay: .66s }
+      #word path:nth-child(8) { animation-delay: .77s }
+      #word path:nth-child(9) { animation-delay: .92s }
+      .glint { animation: sparkle 6s steps(6) infinite }
+      .glint.end { animation-delay: 1s }
+      .peek { animation: peek 6s steps(1) infinite }
+      .muzzle { animation: glance 6s steps(3) infinite }
+      .eyes { animation: wink 6s steps(1) infinite }
+      .lid { animation: squint 6s steps(1) infinite }
+      .side-blink { animation: sideBlink 6s steps(1) infinite }
+      .ear { transform-origin:972px 187px; animation: twitch 6s steps(3) infinite }
+      .tail { transform-origin:1011px 304px; animation: swish 3s steps(9) infinite }
+      .tip { transform-origin:992px 305px; animation: flick 3s steps(7) infinite }
       .caret { animation: blink 1.5s steps(1) infinite }
       .star { animation: shine 4.5s ease-in-out infinite alternate }
       .late { animation-delay: -3s }
       .beacon { animation: shine 1.7s ease-in-out infinite alternate }
-      .meteor { animation: across 13s linear infinite }
+      .meteor { animation: across 9s -7s linear infinite }
+      .love { animation: float 6s steps(12) infinite }
+      .window { animation: light 7s steps(1) infinite }
+      .window.late { animation-delay:-3.5s }
+      .crt { animation: raster 4s linear infinite }
+      .code { animation: type 8s infinite }
+      .code.two { animation-delay:.68s }
+      .code.three { animation-delay:1.36s }
+      .code.four { animation-delay:2.04s }
+      .code.five { animation-delay:2.72s }
     }
+    @keyframes ripple {
+      0%, 15%, 100% { transform:translateY(0); fill:inherit }
+      5% { transform:translateY(-1.55px); fill:var(--crest) }
+      10% { transform:translateY(.3px); fill:var(--fall) }
+    }
+    @keyframes sparkle {
+      0%, 14%, 100% { transform:scale(0); opacity:0 }
+      5% { transform:scale(1.9); opacity:1 }
+    }
+    /* The tabby looks away from the screen, blinks and turns back. */
+    @keyframes peek { 0%,78% {opacity:0} 40% {opacity:1} }
+    @keyframes glance {
+      40%,78% {transform:translate(-7px,1px)}
+      46%,72% {transform:translate(0,0)}
+    }
+    @keyframes wink { 0%,57%,68% {opacity:1} 54%,65% {opacity:0} }
+    @keyframes squint { 0%,57%,68% {opacity:0} 54%,65% {opacity:1} }
+    @keyframes sideBlink { 0%,20%,40%,81% {opacity:0} 17%,38%,78% {opacity:1} }
+    @keyframes twitch { 47%,56% {transform:rotate(0deg)} 51% {transform:rotate(16deg)} }
+    @keyframes swish {
+      0%,12%,63%,100% {transform:rotate(0deg)}
+      36% {transform:rotate(13deg)}
+      78% {transform:rotate(5deg)}
+    }
+    @keyframes flick {
+      0%,20%,64%,100% {transform:rotate(0deg)}
+      42% {transform:rotate(24deg)}
+      85% {transform:rotate(8deg)}
+    }
+    @keyframes type {
+      0%,100% { transform:scaleX(0); animation-timing-function:steps(9) }
+      8%,81% { transform:scaleX(1) }
+      82% { transform:scaleX(0) }
+    }
+    @keyframes float {
+      0%,54% {opacity:0; transform:translateY(7px)}
+      65%,79% {opacity:1}
+      94%,100% {opacity:0; transform:translateY(-25px)}
+    }
+    @keyframes raster { from {transform:translateY(-32px)} to {transform:translateY(84px)} }
+    @keyframes light { 0%,31%,81% {opacity:.9} 32%,75% {opacity:.05} }
     @keyframes blink { 60% { opacity: .2 } }
     @keyframes shine { from { opacity: .2 } to { opacity: 1 } }
     @keyframes across {
@@ -26,6 +95,10 @@
   <defs>
     <clipPath id="edge"><path d="M0 12h4V4h8V0h1062v4h8v8h4v338h-4v8h-8v4H12v-4H4v-8H0Z"/></clipPath>
     <path id="spark" d="M-1-5h2v4h4v2H1v4h-2V1h-4v-2h4Z"/>
+    <clipPath id="glass"><rect width="107" height="80" rx="7"/></clipPath>
+    <linearGradient id="phosphor" x2="0" y2="1">
+      <stop stop-color="#70ffee" stop-opacity="0"/><stop offset="1" stop-color="#70ffee" stop-opacity=".1"/>
+    </linearGradient>
     <radialGradient id="lamp"><stop stop-color="#fff6a2" stop-opacity=".65"/><stop offset="1" stop-color="#ff8b23" stop-opacity="0"/></radialGradient>
     <!-- Hand-lettered pixel wordmark. -->
     <g id="word" fill-rule="evenodd">
@@ -62,13 +135,107 @@
       <path d="M595 83h3v4h-3z" fill="#ff9476"/>
     </g>
     <circle class="star" cx="977" cy="96" r="44" fill="url(#lamp)"/>
-    <path class="caret" d="M832 221h7v4h-7z" fill="#a0ffe1"/>
+    <!-- Pixel code on the angled glass of the rooftop monitor. -->
+    <g transform="matrix(1 -.01 .04 1 783 148)" clip-path="url(#glass)">
+      <rect width="107" height="80" fill="#172541"/>
+      <path fill="#62ceb7" d="M5 6h4v4H5zm0 11h4v4H5zm0 11h4v4H5zm0 11h4v4H5zm0 11h4v4H5zm0 11h4v4H5zm0 11h4v4H5z"/>
+      <path fill="#63d7bb" d="M18 6h14v4H18zm17 0h21v4H35z"/>
+      <g transform="translate(18 17)">
+        <g class="code"><path fill="#ed9066" d="M0 0h18v4H0zm21 0h34v4H21z"/></g>
+        <g class="code two"><path fill="#9575d2" d="M9 11h31v4H9zm34 0h15v4H43z"/></g>
+        <g class="code three"><path fill="#d27ebe" d="M19 22h9v4h-9zm13 0h42v4H32z"/></g>
+        <g class="code four"><path fill="#62ceb7" d="M9 33h17v4H9zm21 0h8v4h-8z"/></g>
+        <g class="code five"><path fill="#fa956e" d="M0 44h8v4H0zm11 0h26v4H11z"/></g>
+        <path class="caret" d="M0 55h8v4H0z" fill="#affff3"/>
+      </g>
+      <rect class="crt" width="107" height="26" fill="url(#phosphor)"/>
+    </g>
+    <g transform="translate(945 137)">
+      <g class="love" opacity="0">
+        <path fill="#522849" d="M-8-10h6v3h4v-3h6v3h4v9H9v3H6v3H3v3h-6V8h-3V5h-3V2h-3v-9h4z"/>
+        <path fill="#ff7994" d="M-7-8h5v3h4v-3h5v3h3v6H7v3H4v3H1v2h-2V7h-3V4h-3V1h-3v-6h3z"/>
+        <path fill="#ffd0d2" d="M-6-5h3v3h-3z"/>
+      </g>
+    </g>
+    <!-- Hand-drawn sprite layers. The profile pose is part of the original scene. -->
+    <g shape-rendering="crispEdges">
+      <g class="side-blink" opacity="0">
+        <path fill="#ffcd85" d="M934 197h4v8h-4z"/>
+        <path fill="#e57930" d="M936 197h3v8h-3z"/>
+        <path fill="#351c32" d="M933 201h3v1h3v2h-4v-1h-2z"/>
+      </g>
+      <g class="peek" opacity="0">
+        <!-- Ears, shaded behind the forehead -->
+        <path fill="#16102d" d="M937 190v-21h2v-3h3v-2h4v2h3v3h3v3h3v4h3v6h-7v8z"/>
+        <path fill="#ffcc79" d="M939 188v-18h2v-3h5v2h2v3h3v3h3v5h2v7z"/>
+        <path fill="#e97535" d="M941 188v-18h4v3h3v3h4v9z"/>
+        <path fill="#b94629" d="M942 183v-10h2v3h3v4h2v3z"/>
+        <path fill="#ff9b73" d="M942 183v-7h2v3h2v4z"/>
+        <path fill="#20102b" d="M961 182l8-16h4l7 21z"/>
+        <g class="ear">
+          <path fill="#16102d" d="M958 183v-5h2v-4h3v-3h3v-3h3v-3h4v-2h5v2h2v5h1v23h-11v-9z"/>
+          <path fill="#bc4824" d="M961 182v-4h2v-3h3v-3h3v-3h4v-3h5v22z"/>
+          <path fill="#f18432" d="M960 182v-4h3v-3h3v-3h3v-3h4v-3h3v14h-4v3z"/>
+          <path fill="#903525" d="M966 182v-4h3v-3h3v-3h3v-2h2v16z"/>
+          <path fill="#f5755a" d="M969 181v-3h3v-2h3v9z"/>
+          <path fill="#ffce7a" d="M962 178v-3h3v-3h3v-3h4v-3h4v2h-3v3h-3v3h-3v3h-3v2z"/>
+        </g>
+        <!-- Rounded cheeks, neck shadow and forehead stripes -->
+        <path fill="#17112e" d="M937 183h7v-3h6v-2h16v2h6v2h6v3h3v4h3v6h2v8h2v9h-3v4h-4v3h-6v3h-8v2h-20v-2h-7v-3h-5v-3h-4v-4h-3v-11h2v-6h2v-6h3v-4h2z"/>
+        <path fill="#a13a26" d="M938 185h7v-3h5v-2h16v2h5v2h6v3h3v4h2v5h2v8h2v7h-3v4h-4v3h-6v2h-8v3h-15v-2h-8v-3h-6v-3h-4v-5h-2v-8h2v-7h2v-5h3z"/>
+        <path fill="#dc5d24" d="M938 185h7v-3h5v-2h16v2h5v2h5v4h3v4h2v6h2v12h-2v4h-4v3h-9v3h-24v-2h-7v-4h-4v-4h-3v-8h2v-7h2v-5h3v-3h1z"/>
+        <path fill="#f58a36" d="M938 185h7v-3h5v-2h12v2h5v2h5v4h4v4h2v7h2v10h-4v4h-7v3h-32v-3h-4v-3h-3v-8h2v-7h2v-5h3z"/>
+        <path fill="#ffbb60" d="M938 185h7v-3h5v-2h11v2h-10v2h-5v2h-6v3h-2v5h-2v6h-2v8h-4v-6h2v-7h2v-5h3v-3h1z"/>
+        <path fill="#fff2b9" d="M938 186h2v3h-2v4h-2v4h-2v7h-2v-9h2v-5h3v-3h1z"/>
+        <path fill="#b84321" d="M949 182h4v6h-2v-3h-2zM956 180h5v8h-1v4h-3v-6h-1zM965 181h4v5h-2v3h-3v-4h1zM975 196h7v2h-9v-1h2zM978 201h6v3h-9v-1h3zM932 198h6v1h3v2h-9z"/>
+        <path fill="#ffc980" d="M930 204h5v3h5v2h7v2h21v-2h10v-2h5v4h-3v4h-5v2h-6v2h-5v3h-7v4h-3v-2h-7v-2h-5v-3h-6v-3h-4v-4h-2z"/>
+        <path fill="#ffe5ac" d="M930 205h4v3h5v2h7v2h20v2h7v2h-7v2h-7v3h-6v2h-6v-2h-5v-3h-6v-3h-4v-4h-2z"/>
+        <path stroke="#ffda95" stroke-width="1.5" d="M938 207l-16-1m17 4-17 4m18-1-15 8m52-14 16-2m-16 5 16 3m-17 0 13 7"/>
+        <g class="muzzle">
+          <path fill="#ed7950" d="M938 206h6v3h-6zm33 0h7v3h-7z"/>
+          <path fill="#ffe5ac" d="M950 208h4v-2h7v2h4v5h-15z"/>
+          <path fill="#783330" d="M955 207h5v2h-1v1h-3v-1h-1zM957 210h1v2h3v1h-3v-1h-2v1h-3v-1h3v-1h1z"/>
+          <g class="eyes" fill="#231731">
+            <path d="M943 198h2v-2h5v2h1v7h-2v1h-5v-2h-1zm21 0h2v-2h5v2h1v7h-2v1h-5v-2h-1z"/>
+            <path fill="#fff8dd" d="M944 198h3v3h-3zm21 0h3v3h-3z"/>
+            <path fill="#9de7ee" d="M948 203h2v2h-2zm21 0h2v2h-2z"/>
+          </g>
+          <path class="lid" opacity="0" fill="#2b192f" d="M942 202h2v1h5v-1h3v2h-2v1h-6v-1h-2zm21 0h2v1h5v-1h3v2h-2v1h-6v-1h-2z"/>
+        </g>
+      </g>
+      <!-- Two independently pivoting sections let the striped tail curl over the paw. -->
+      <path fill="#131537" d="M963 302l7-9 11 2 9 2h19l7-6 13 2 3 8-7 8-15 5-27 2-15-4-5-4z"/>
+      <path fill="#291b39" d="M966 300l5-6 12 2 13 2h18l3 5-32 4-16-1z"/>
+      <path fill="#aa4426" d="M1016 287h10v2h3v3h2v10h-2v3h-3v4h-8v2h-9v-14h4v-5h3z"/>
+      <path fill="#f47826" d="M1019 286h6v3h3v3h2v8h-3v4h-4v3h-11v-10h4v-4h2z"/>
+      <path fill="#b34825" d="M1016 292h7v2h3v3h2v4h-3v-3h-3v-2h-7z"/>
+      <g class="tail">
+        <path fill="#a63e23" d="M989 299l17-2 9-3 7 3 3 6-3 5-10 4-23 2z"/>
+        <path fill="#ef7122" d="M991 299l16-2 8-3 6 4 2 5-4 4-10 3-18 1z"/>
+        <path fill="#b24622" d="M1012 295h4v2h3v4h2v5h-4v-5h-2v-3h-3zM1002 298h5v2h2v4h2v7h-5v-6h-2v-4h-2z"/>
+        <g class="tip">
+          <path fill="#1d1328" d="M965 296h4v-3h12v2h6v1h8v2h-5v15h-12v-2h-8v-2h-5v-3h-2v-8h2z"/>
+          <path fill="#ae4528" d="M966 298h3v-3h10v1h8v1h11v3h2v13h-19v-1h-6v-2h-6v-2h-4v-9h1z"/>
+          <path fill="#f57922" d="M965 300h2v-3h4v-2h9v1h8v1h10v5h3v9h-17v-1h-10v-1h-5v-2h-3z"/>
+          <path fill="#ff9e40" d="M979 296h9v1h10v4h-3v3h-10v2h-9v-6z"/>
+          <path fill="#b94a22" d="M992 298h4v4h2v10h-6v-4h2v-6h-2zM982 297h4v3h2v4h-2v7h-6v-7h2z"/>
+          <path fill="#ffb568" d="M965 300h2v-3h4v-2h9v1h4v4h-3v4h-2v6h-4v-2h-6v-2h-3z"/>
+          <path fill="#ffe2a0" d="M965 300h2v-3h4v-2h9v1h3v3h-3v3h-2v5h-2v-4h-4v1h-3v-3h-4z"/>
+        </g>
+      </g>
+    </g>
+    <g fill="#ffcf82">
+      <path class="window" d="M33 323h3v7h-3zM129 339h5v6h-5zM207 317h6v5h-6zM356 337h5v9h-5zM424 313h4v7h-4z"/>
+      <path class="window late" d="M53 311h3v6h-3zM114 328h5v6h-5zM285 322h6v6h-6zM345 338h4v9h-4zM460 304h3v6h-3z"/>
+    </g>
     <g transform="translate(54 98) scale(6.25 6.65)">
-      <use xlink:href="#word" y="1" fill="#422958"/>
-      <use xlink:href="#word" y=".56" fill="#ff9768"/>
-      <use xlink:href="#word" fill="#fff1ce"/>
+      <use xlink:href="#word" y="1" fill="#422958" style="--crest:#214872;--fall:#503658"/>
+      <use xlink:href="#word" y=".56" fill="#ff9768" style="--crest:#319dab;--fall:#f89562"/>
+      <use xlink:href="#word" fill="#fff1ce" style="--crest:#75ffe0;--fall:#ffd07c"/>
       <path class="caret" d="M72 8.5h5v1.6h-5z" fill="#ffac6c"/>
     </g>
+    <g transform="translate(48 85)"><use class="glint" opacity="0" xlink:href="#spark" fill="#8ffff1"/></g>
+    <g transform="translate(493 91)"><use class="glint end" opacity="0" xlink:href="#spark" fill="#ffdd94"/></g>
     <g class="desktop">
       <path fill="#7bf2c5" d="M58 56h3v-3h7v3h3v7h-3v3h-7v-3h-3z"/>
       <text x="84" y="66" font-size="20" font-weight="bold" letter-spacing="1.8" fill="#88f5cf">OPEN TO INTERNSHIPS</text>

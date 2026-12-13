@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="320" viewBox="0 0 400 320" role="img" aria-labelledby="title desc">
+  <title id="title">Binary search</title>
+  <desc id="desc">Find 23 in a sorted array. First check 14 and move right. Then check 32 and move left. The cat finds 23 at index 4.</desc>
+  <style>
+    text { font: bold 20px Consolas, 'Liberation Mono', monospace; fill:#e6ecff }
+    .title { font-size:24px; fill:#fff1d6 }
+    .target { font-size:18px; fill:#ffd38c }
+    .number { text-anchor:middle; font-size:22px }
+    .first, .second { opacity:0 }
+    .success { fill:#89f7d9 }
+    .discard { opacity:.4 }
+    .tip { font-size:17px; fill:#bac9eb }
+    @media (prefers-reduced-motion:no-preference) {
+      .cat { animation:jump 9s ease-in-out infinite }
+      .first { animation:first 9s steps(1) infinite }
+      .second { animation:second 9s steps(1) infinite }
+      .last { animation:last 9s steps(1) infinite }
+      .lower { animation:lower 9s steps(1) infinite }
+      .upper { animation:upper 9s steps(1) infinite }
+      .heart { animation:heart 1.4s steps(3) infinite alternate }
+    }
+    /* Middle indices for the three inclusive intervals [0,6], [4,6], [4,4]. */
+    @keyframes jump {
+      0%,23%,100% { transform:translate(-52px,0) }
+      29% { transform:translate(0,-34px) }
+      35%,55% { transform:translate(52px,0) }
+      60% { transform:translate(26px,-22px) }
+      65%,91% { transform:translate(0,0) }
+      95% { transform:translate(-26px,-18px) }
+    }
+    @keyframes first { 0% {opacity:1} 35%,100% {opacity:0} }
+    @keyframes second { 0%,65% {opacity:0} 35% {opacity:1} }
+    @keyframes last { 0% {opacity:0} 65%,100% {opacity:1} }
+    @keyframes lower { 0% {opacity:1} 24%,100% {opacity:.4} }
+    @keyframes upper { 0% {opacity:1} 56%,100% {opacity:.4} }
+    @keyframes heart { to {transform:translateY(-5px)} }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#111936"/><stop offset=".51" stop-color="#343568"/><stop offset=".65" stop-color="#111936"/>
+    </linearGradient>
+    <path id="cell" fill="#243664" stroke="#6d83bd" stroke-width="2" d="M-21 5h4V1h34v4h4v36h-4v4h-34v-4h-4z"/>
+    <path id="active" fill="none" stroke="currentColor" stroke-width="3" d="M-21 5h4V1h34v4h4v36h-4v4h-34v-4h-4z"/>
+    <path id="star" d="M-1-5h2v4h4v2H1v4h-2V1h-4v-2h4z"/>
+  </defs>
+  <rect width="400" height="320" rx="13" fill="url(#sky)"/>
+  <text x="20" y="39" class="title">Binary search</text>
+  <text x="379" y="38" class="target" text-anchor="end">FIND 23</text>
+  <g fill="#d5c9ff">
+    <use xlink:href="#star" x="78" y="103"/><use xlink:href="#star" x="343" y="80"/>
+    <path d="M42 67h2v2h-2zM121 80h3v3h-3zM154 54h2v2h-2zM352 122h2v2h-2zM246 68h3v3h-3zM30 121h3v3h-3z"/>
+  </g>
+  <path fill="#7276bb" opacity=".5" d="M12 147h14v-5h10v-8h23v4h10v7h17v4H12zM320 146h9v-5h13v-5h14v6h13v4h12v4h-61z"/>
+  <g transform="translate(252 153)">
+    <g class="cat">
+      <g transform="translate(-27 -51) scale(3)" shape-rendering="crispEdges">
+        <path fill="#bd5735" d="M2 0h2v1h2v1h6V1h2V0h2v5h1v5h-2v1h-1v3h-3v-2H7v2H4v-3H3v-1H1V5h1z"/>
+        <path fill="#ffa855" d="M2 0h2v1h2v1h6V1h2V0h2v5h1v4h-2v1H3V9H1V5h1zM4 11h3v2H4zm7 0h3v2h-3z"/>
+        <path fill="#ffe3b8" d="M4 8h3V7h4v1h3v3H4zM3 2h1v1h1v1H3zm10 1h1V2h1v2h-2z"/>
+        <path fill="#cd573d" d="M7 2h1v2H7zm3 0h1v2h-1zM1 6h2v1H1zm14 0h2v1h-2z"/>
+        <path fill="#261832" d="M5 5h2v3H5zm6 0h2v3h-2zM8 8h2v1H8z"/>
+        <path fill="#ff8b62" d="M7 15h4v1h-1v1H8v-1H7z"/>
+      </g>
+      <g class="last"><path class="heart" fill="#ff89a6" d="M-10-71h7v4h6v-4h7v4h3v6h-4v4H5v4H-5v-4h-4v-4h-4v-6h3z"/></g>
+    </g>
+  </g>
+  <g transform="translate(0 160)" class="number">
+    <g class="discard lower">
+      <use xlink:href="#cell" x="44"/><text class="number" x="44" y="31">3</text>
+      <use xlink:href="#cell" x="96"/><text class="number" x="96" y="31">6</text>
+      <use xlink:href="#cell" x="148"/><text class="number" x="148" y="31">9</text>
+      <use xlink:href="#cell" x="200"/><text class="number" x="200" y="31">14</text>
+      <use class="first" xlink:href="#active" x="200" color="#ffbc77"/>
+    </g>
+    <use xlink:href="#cell" x="252"/><text class="number" x="252" y="31">23</text>
+    <use class="last" xlink:href="#active" x="252" color="#77efc6"/>
+    <g class="discard upper">
+      <use xlink:href="#cell" x="304"/><text class="number" x="304" y="31">32</text>
+      <use xlink:href="#cell" x="356"/><text class="number" x="356" y="31">48</text>
+      <use class="second" xlink:href="#active" x="304" color="#ffbc77"/>
+    </g>
+  </g>
+  <g text-anchor="middle">
+    <text class="first" x="200" y="242">14 &lt; 23 · Search right</text>
+    <text class="second" x="200" y="242">32 &gt; 23 · Search left</text>
+    <text class="last success" x="200" y="242">23 found at index 4!</text>
+    <path d="M23 265H377" stroke="#314273"/>
+    <text class="tip" x="187" y="297">Try it on LeetCode</text>
+    <path stroke="#ffbd72" stroke-width="2.5" fill="none" d="M297 297l11-11m-11 0h11v11"/>
+  </g>
+</svg>

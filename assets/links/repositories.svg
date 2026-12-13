@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="42" viewBox="0 0 202 42" role="img">
+  <title>Browse all repositories</title>
+  <path fill="#2e3967" d="M7 6h188v4h5v27h-5v4H7v-4H2V10h5z"/>
+  <path fill="#152344" stroke="#647bab" stroke-width="1.5" d="M7 1h188v4h5v27h-5v4H7v-4H2V5h5z"/>
+  <path d="M20 12l-6 6 6 6m8-12 6 6-6 6" stroke="#7de8ca" stroke-width="3" fill="none"/>
+  <text x="44" y="23.5" font-family="Consolas, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#edf2ff">All repositories</text>
+</svg>

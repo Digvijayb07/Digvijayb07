@@ -10,51 +10,57 @@
   <a href="https://codeforces.com/profile/Digvijayb07"><img src="assets/links/codeforces.svg" alt="Codeforces" /></a>
 </p>
 
-I build **backend systems** and **AI applications**. Right now, I’m working on **developer tools** that make unfamiliar codebases easier to explore.
+<p align="center">
+  I build <strong>backend systems</strong>, <strong>AI applications</strong>, and <strong>developer tools</strong>.
+</p>
 
-## <img src="assets/work.svg" width="24" alt="" /> Selected projects
+<!-- Each project SVG embeds its matching WebP for GitHub and includes a compact layout. -->
+<!-- When RepoLens goes public, link its card here and update the project notes below.
+     Its status, tests and next milestone are in assets/repolens.svg (desktop and mobile). -->
+<p align="center">
+  <img src="assets/work.svg" width="100%" alt="Selected projects" />
+  <img src="assets/repolens.svg" width="100%" alt="RepoLens · Python repository scanner in development. Ten tests passing. AI analysis comes next." />
+  <a href="https://github.com/Digvijayb07/InterviewIQ"><img src="assets/interviewiq.svg" width="49%" alt="InterviewIQ source · AI interview preparation using React, Node.js and Gemini" /></a>
+  <a href="https://github.com/Digvijayb07/Banking-System"><img src="assets/banking.svg" width="49%" alt="Banking System API source · ledger-based transfers using Node.js, Express and MongoDB" /></a>
+</p>
 
-### <img align="right" src="assets/repolens.webp" width="24%" alt="" /> RepoLens <img src="assets/in-progress.svg" width="92" alt="In progress" />
-
-RepoLens scans a repository for source files and collects their metadata. File filters and scan limits let you control how much it reads.
-
-`Python` &nbsp; **10 scanner tests passing.** AI analysis comes next.
-
-### <a href="https://github.com/Digvijayb07/InterviewIQ"><img align="right" src="assets/interviewiq.webp" width="24%" alt="InterviewIQ source" /></a> [InterviewIQ](https://github.com/Digvijayb07/InterviewIQ)
-
-Compare your résumé with a job description to spot skill gaps and practice interview questions tailored to the role.
-
-`React` `Node.js` `Gemini` &nbsp; [Live&nbsp;demo&nbsp;↗](https://interviewiq-ruby.vercel.app/)
-
-### <a href="https://github.com/Digvijayb07/Banking-System"><img align="right" src="assets/banking.webp" width="24%" alt="Banking System API source" /></a> [Banking System API](https://github.com/Digvijayb07/Banking-System)
-
-This API records both sides of a transfer in a ledger. Idempotency keys keep a retried request from moving money twice.
-
-`Node.js` `Express` `MongoDB` &nbsp; [Source&nbsp;↗](https://github.com/Digvijayb07/Banking-System)
-
-[Browse all repositories →](https://github.com/Digvijayb07?tab=repositories)
-
-## <img src="assets/tools.svg" width="24" alt="" /> My toolkit
-
-I’m studying **system design**, **agentic AI**, **cloud computing**, and **data structures and algorithms** (DSA).
-
-<img src="assets/stack.svg" width="100%" alt="Code and APIs — Python, JavaScript, C++, Node.js, Express, FastAPI, pytest. Frontend — HTML, CSS, React, Next.js, React Router, Tailwind CSS. Data and cloud — MongoDB, MySQL, PostgreSQL, Supabase, Google Cloud, Vercel. Developer tools — Git, GitHub, Postman, npm, Nodemon, PowerShell, Unity." />
-
-## <img src="assets/activity-title.svg" width="24" alt="" /> Activity &amp; algorithms
-
-<a href="https://github.com/Digvijayb07"><img src="assets/activity.svg" width="100%" alt="GitHub contributions, commits, pull requests, current and longest streaks, and the past year’s contribution calendar" /></a>
+<p align="center">
+  <a href="https://github.com/Digvijayb07?tab=repositories"><img src="assets/links/repositories.svg" alt="Browse all repositories" /></a>
+</p>
 
 <details>
-  <summary>Watch the contribution snake</summary>
+<summary><strong>How the projects work</strong></summary>
+
+- **RepoLens** is my Python toolkit for exploring unfamiliar repositories. The scanner finds source files, collects metadata and applies filters and scan limits. All 10 scanner tests pass. I’m working toward AI analysis.
+- **[InterviewIQ](https://github.com/Digvijayb07/InterviewIQ)** compares a résumé with a job description, identifies skill gaps and creates practice questions for the role. Built with React, Node.js and Gemini. [Live demo ↗](https://interviewiq-ruby.vercel.app/)
+- **[Banking System API](https://github.com/Digvijayb07/Banking-System)** records both sides of a transfer in a single database transaction. Idempotency keys keep a retry from moving money twice. Built with Node.js, Express and MongoDB.
+
+</details>
+
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="I’m learning system design, agentic AI, cloud computing, and data structures and algorithms (DSA)." />
+</p>
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="My toolkit" />
+  <img src="assets/stack.svg" width="100%" alt="Code and APIs — Python, JavaScript, C++, Node.js, Express, FastAPI, pytest. Frontend — HTML, CSS, React, Next.js, React Router, Tailwind CSS. Data and cloud — MongoDB, MySQL, PostgreSQL, Supabase, Google Cloud, Vercel. Developer tools — Git, GitHub, Postman, npm, Nodemon, PowerShell, Unity." />
+</p>
+
+<p align="center">
+  <img src="assets/activity-title.svg" width="100%" alt="Activity and algorithms" />
+  <a href="https://github.com/Digvijayb07"><img src="assets/activity.svg" width="100%" alt="GitHub contributions, commits, pull requests and streaks over the past year. Each building represents one week, with taller, brighter towers for busier weeks." /></a>
+</p>
+
+<details>
+  <summary><strong>Watch the contribution snake</strong></summary>
   <p align="center">
     <a href="https://github.com/Digvijayb07"><img src="assets/snake.svg" width="100%" alt="A pixel snake collects my GitHub contributions" /></a>
   </p>
 </details>
 
 <p align="center">
-  <a href="https://leetcode.com/u/digvijayb07/"><img src="https://leetcard.jacoblin.cool/digvijayb07?colors=111936,283864,fff2dc,bac9ed,ffb262,64e0c2,ffbd68,ff8094&amp;ext=heatmap&amp;font=Fira%20Code&amp;radius=12&amp;border=0&amp;animation=false" width="500" alt="LeetCode problems solved by difficulty and submission heatmap" /></a>
-  <br/>
-  <a href="https://leetcode.com/u/digvijayb07/">LeetCode</a> · <a href="https://www.codechef.com/users/digvijayb07">CodeChef</a> · <a href="https://codeforces.com/profile/Digvijayb07">Codeforces</a>
+  <a href="https://leetcode.com/u/digvijayb07/"><img src="https://leetcard.jacoblin.cool/digvijayb07?colors=111936,283864,fff2dc,bac9ed,ffb262,64e0c2,ffbd68,ff8094&amp;ext=heatmap&amp;font=Fira%20Code&amp;radius=12&amp;border=0&amp;animation=false" width="430" alt="LeetCode problems solved by difficulty and submission heatmap" /></a>
+  <a href="https://leetcode.com/problems/binary-search/"><img src="assets/binary-search.svg" width="344" alt="Try binary search on LeetCode. The cat checks 14, then 32, then finds 23 at index 4." /></a>
 </p>
 
 <p align="center">

@@ -1,9 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 -1.5 16 16" shape-rendering="crispEdges">
-  <path fill="#7d354c" d="M1 5h3V2h8v3h3v1h1v8H0V6h1zm5-1v1h4V4z"/>
-  <path fill="#fc795e" d="M1 6h14v7H1z"/>
-  <path fill="#de4e52" d="M1 10h14v3H1z"/>
-  <path fill="#ffc187" d="M1 6h14v1H1z"/>
-  <path fill="#613655" d="M0 9h16v1H0z"/>
-  <path fill="#ffde90" d="M3 8h2v3H3zm8 0h2v3h-2z"/>
-  <path fill="#c8cfee" d="M5 2h6v1H5z"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="66" viewBox="0 0 900 66" role="img">
+  <title>Toolkit</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .dot { animation:travel 6.8s linear infinite }
+      .gem { animation:shine 6.8s steps(4) infinite }
+    }
+    @keyframes travel {
+      0% { transform:translateX(0); opacity:0 }
+      8%,43% { opacity:1 }
+      51%,100% { transform:translateX(297px); opacity:0 }
+    }
+    @keyframes shine { 0%,40%,75%,100% {opacity:.68} 51% {opacity:1} }
+  </style>
+  <defs>
+    <g id="title" transform="translate(349 18) scale(4)" shape-rendering="crispEdges">
+      <path d="M0 0h6v1h-6ZM2 1h2v1h-2ZM2 2h2v1h-2ZM2 3h2v1h-2ZM2 4h2v1h-2ZM2 5h2v1h-2ZM2 6h2v1h-2Z"/>
+      <path d="M8.75 0h4v1h-4ZM7.75 1h2v1h-2ZM11.75 1h2v1h-2ZM7.75 2h2v1h-2ZM11.75 2h2v1h-2ZM7.75 3h2v1h-2ZM11.75 3h2v1h-2ZM7.75 4h2v1h-2ZM11.75 4h2v1h-2ZM7.75 5h2v1h-2ZM11.75 5h2v1h-2ZM8.75 6h4v1h-4Z"/>
+      <path d="M16.5 0h4v1h-4ZM15.5 1h2v1h-2ZM19.5 1h2v1h-2ZM15.5 2h2v1h-2ZM19.5 2h2v1h-2ZM15.5 3h2v1h-2ZM19.5 3h2v1h-2ZM15.5 4h2v1h-2ZM19.5 4h2v1h-2ZM15.5 5h2v1h-2ZM19.5 5h2v1h-2ZM16.5 6h4v1h-4Z"/>
+      <path d="M23.25 0h2v1h-2ZM23.25 1h2v1h-2ZM23.25 2h2v1h-2ZM23.25 3h2v1h-2ZM23.25 4h2v1h-2ZM23.25 5h2v1h-2ZM23.25 6h6v1h-6Z"/>
+      <path d="M31 0h2v1h-2ZM35 0h2v1h-2ZM31 1h2v1h-2ZM35 1h2v1h-2ZM31 2h2v1h-2ZM34 2h2v1h-2ZM31 3h4v1h-4ZM31 4h2v1h-2ZM34 4h2v1h-2ZM31 5h2v1h-2ZM35 5h2v1h-2ZM31 6h2v1h-2ZM35 6h2v1h-2Z"/>
+      <path d="M38.75 0h4v1h-4ZM39.75 1h2v1h-2ZM39.75 2h2v1h-2ZM39.75 3h2v1h-2ZM39.75 4h2v1h-2ZM39.75 5h2v1h-2ZM38.75 6h4v1h-4Z"/>
+      <path d="M44.5 0h6v1h-6ZM46.5 1h2v1h-2ZM46.5 2h2v1h-2ZM46.5 3h2v1h-2ZM46.5 4h2v1h-2ZM46.5 5h2v1h-2ZM46.5 6h2v1h-2Z"/>
+    </g>
+    <g id="trail">
+      <path stroke="#526297" stroke-opacity=".6" stroke-width="3" d="M0 33H291"/>
+      <path stroke="#71efce" stroke-width="3" d="M248 33h44"/>
+      <g class="dot" opacity="0" fill="#71efce"><path d="M0 30h7v6H0zM-13 31h8v4h-8z"/></g>
+      <g transform="translate(313 33)">
+        <path class="gem" fill="#71efce" stroke="#16244b" stroke-width="2" d="M-3-12h6v6h3v3h6v6H6v3H3v6h-6V6h-3V3h-6v-6h6v-3h3Z"/>
+        <path fill="#fff4d6" d="M-2-3h4v6h-4z"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#trail"/>
+  <use xlink:href="#trail" transform="translate(900 0) scale(-1 1)"/>
+  <use xlink:href="#title" y="3" stroke="#151c3e" stroke-width="1.2" fill="#151c3e"/>
+  <use xlink:href="#title" stroke="#151c3e" stroke-width="1.2" fill="#151c3e"/>
+  <use xlink:href="#title" fill="#62baae" y="2"/>
+  <use xlink:href="#title" fill="#c9ffeb"/>
 </svg>
