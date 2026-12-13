@@ -1,50 +1,53 @@
-<!-- PROFILE HEADER -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1A1B27,55:24283B,100:414868&amp;height=200&amp;section=header&amp;text=Digvijay%20B&amp;fontSize=58&amp;fontColor=C0CAF5&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Software%20Engineering%20%7C%20Backend%20%7C%20AI&amp;descSize=19&amp;descAlignY=58" alt="Digvijay B — Software Engineering, Backend, AI" />
-</p>
+<!-- Digvijay B / Tokyo Night. Local vector artwork + live public widgets. -->
+<div align="center">
+  <img src="assets/hero.svg" width="100%" alt="Digvijay B — Computer Engineering student, exploring backend engineering, AI and developer tooling. Open to internships." />
+  <br/>
+  <a href="https://linkedin.com/in/digvijayb07"><img src="https://img.shields.io/badge/LinkedIn-24283B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=7AA2F7" alt="LinkedIn" /></a>
+  <a href="https://x.com/Digvijayb07"><img src="https://img.shields.io/badge/X-24283B?style=for-the-badge&amp;logo=x&amp;logoColor=C0CAF5" alt="X" /></a>
+  <a href="https://leetcode.com/u/digvijayb07/"><img src="https://img.shields.io/badge/LeetCode-24283B?style=for-the-badge&amp;logo=leetcode&amp;logoColor=E0AF68" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/digvijayb07"><img src="https://img.shields.io/badge/CodeChef-24283B?style=for-the-badge&amp;logo=codechef&amp;logoColor=C0CAF5" alt="CodeChef" /></a>
+  <a href="https://codeforces.com/profile/Digvijayb07"><img src="https://img.shields.io/badge/Codeforces-24283B?style=for-the-badge&amp;logo=codeforces&amp;logoColor=7DCFFF" alt="Codeforces" /></a>
+  <br/><br/>
+  <img src="assets/terminal.svg" width="100%" alt="About me: backend and AI engineering, system design, cloud and agentic AI. Currently building RepoLens, a Python repository analysis toolkit; initial scanner has ten passing tests." />
+</div>
+<br/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=7AA2F7&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=42&amp;lines=Computer+Engineering+Student;Exploring+Backend+and+AI+Engineering;Building+RepoLens;Learning.+Building.+Improving." alt="Computer Engineering student exploring Backend and AI Engineering, building RepoLens" />
-</p>
+<!-- Featured work: each visual card is a link. RepoLens is featured in the terminal until its public URL is confirmed. -->
+<div align="center">
+  <img src="assets/work.svg" width="100%" alt="Selected builds" />
+  <a href="https://github.com/Digvijayb07/InterviewIQ"><img src="assets/interviewiq.svg" width="49%" alt="InterviewIQ — AI interview preparation, resume analysis and skill gaps; React, Node.js, Gemini. View repository." /></a>
+  <a href="https://github.com/Digvijayb07/Banking-System"><img src="assets/banking.svg" width="49%" alt="Banking System API — ledger-based transfers, transactions and idempotency; Node.js, Express, MongoDB. View repository." /></a>
+  <br/>
+  <a href="https://interviewiq-ruby.vercel.app/"><img src="https://img.shields.io/badge/InterviewIQ_live_demo-24283B?style=flat-square&amp;logo=vercel&amp;logoColor=BB9AF7" alt="InterviewIQ live demo" /></a>
+  <a href="https://github.com/Digvijayb07?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-24283B?style=flat-square&amp;logo=github&amp;logoColor=7DCFFF" alt="All repositories" /></a>
+</div>
+<br/>
 
----
+<div align="center">
+  <img src="assets/stack.svg" width="100%" alt="The toolkit — languages, frameworks and developer tools" />
+  <br/><br/>
+  <img width="83%" src="https://skillicons.dev/icons?i=cpp,py,js,html,css,react,nextjs,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,supabase,gcp,vercel,git,github,postman,npm,powershell,unity&amp;theme=dark&amp;perline=8" alt="C++, Python, JavaScript, HTML, CSS, React, Next.js, Tailwind, Node.js, Express, FastAPI, MongoDB, MySQL, PostgreSQL, Supabase, Google Cloud, Vercel, Git, GitHub, Postman, npm, PowerShell, Unity" />
+  <br/>
+  <img src="https://img.shields.io/badge/pytest-24283B?style=flat-square&amp;logo=pytest&amp;logoColor=7DCFFF" alt="pytest" />
+  <img src="https://img.shields.io/badge/React_Router-24283B?style=flat-square&amp;logo=reactrouter&amp;logoColor=F7768E" alt="React Router" />
+  <img src="https://img.shields.io/badge/Nodemon-24283B?style=flat-square&amp;logo=nodemon&amp;logoColor=9ECE6A" alt="Nodemon" />
+</div>
+<br/>
 
-## ⚡ About Me
+<div align="center">
+  <img src="assets/activity-title.svg" width="100%" alt="Activity and algorithms" />
+  <a href="https://github.com/Digvijayb07"><img src="assets/activity.svg" width="100%" alt="GitHub contribution dashboard with contributions, commits, pull requests, streaks and calendar" /></a>
+  <a href="https://github.com/Digvijayb07"><img src="assets/snake.svg" width="100%" alt="Animated GitHub contribution snake" /></a>
+  <br/><br/>
+  <a href="https://leetcode.com/u/digvijayb07/"><img width="66%" src="https://leetcard.jacoblin.cool/digvijayb07?theme=nord&amp;ext=heatmap&amp;font=Fira%20Code" alt="LeetCode problem-solving statistics and submission heatmap" /></a>
+  <br/>
+  <a href="https://www.codechef.com/users/digvijayb07">CodeChef</a> · <a href="https://codeforces.com/profile/Digvijayb07">Codeforces</a>
+</div>
+<br/>
 
-```text
-$ whoami
-Digvijay B | Computer Engineering Student
+<div align="center">
+  <img src="assets/footer.svg" width="100%" alt="Build systems, not just features. Always learning, always iterating." />
+  <img src="https://komarev.com/ghpvc/?username=Digvijayb07&amp;label=PROFILE%20VIEWS&amp;color=414868&amp;style=flat-square" alt="Profile views" />
+</div>
 
-$ cat interests.txt
-Backend Engineering | AI Engineering
-System Design | Developer Tooling
-
-$ cat current_project.txt
-RepoLens - Repository analysis toolkit
-Current focus: source discovery, metadata extraction and testing
-
-$ cat learning.txt
-Agentic AI | Cloud Computing | Software Architecture
-Data Structures & Algorithms
-
-$ cat opportunities.txt
-Open to internships and open-source collaborations
-
-$ echo "$PHILOSOPHY"
-Understand deeply. Build thoughtfully. Improve continuously.
-```
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/digvijayb07) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Digvijayb07) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat-square&logo=nodemon&logoColor=%BBDEAD) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat-square&logo=powershell&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=flat-square&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Digvijayb07&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Digvijayb07&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Digvijayb07&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=Digvijayb07&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Credits: original local SVG design; Skill Icons (tandpfun/skill-icons), Shields.io, LeetCode Stats Card (JacobLinCool), Platane/snk, Komarev. GitHub contribution dashboard is generated from GitHub GraphQL by scripts/refresh_activity.py. -->
