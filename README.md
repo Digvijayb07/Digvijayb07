@@ -1,19 +1,38 @@
 <!-- PROFILE HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1A1B27,55:414868,100:7AA2F7&amp;height=230&amp;section=header&amp;text=Digvijay%20B&amp;fontSize=58&amp;fontColor=C0CAF5&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Software%20Engineering%20%7C%20Backend%20%7C%20AI&amp;descSize=19&amp;descAlignY=56" alt="Digvijay B — Software Engineering, Backend, AI" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1A1B27,55:24283B,100:414868&amp;height=200&amp;section=header&amp;text=Digvijay%20B&amp;fontSize=58&amp;fontColor=C0CAF5&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Software%20Engineering%20%7C%20Backend%20%7C%20AI&amp;descSize=19&amp;descAlignY=58" alt="Digvijay B — Software Engineering, Backend, AI" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=7AA2F7&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=50&amp;lines=Computer+Engineering+Student;Exploring+Backend+and+AI+Engineering;Building+RepoLens;Learning.+Building.+Improving." alt="Computer Engineering student exploring Backend and AI Engineering, building RepoLens" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=7AA2F7&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=42&amp;lines=Computer+Engineering+Student;Exploring+Backend+and+AI+Engineering;Building+RepoLens;Learning.+Building.+Improving." alt="Computer Engineering student exploring Backend and AI Engineering, building RepoLens" />
 </p>
-
-<p align="center"><b>Build with purpose. Learn with curiosity. Engineer for impact.</b></p>
 
 ---
 
-# 💫 About Me:
-🎓 Computer Engineering student passionate about software engineering and building meaningful technology.<br><br>🔭 Currently building RepoLens — a repository analysis and developer tooling project.<br><br>💻 Interested in Backend Engineering, AI Engineering and System Design.<br><br>🌱 Currently exploring Agentic AI, scalable backend architectures, cloud computing and software testing.<br><br>🧠 Strengthening my problem-solving skills through Data Structures and Algorithms.<br><br>🤝 Open to internships, open-source collaborations and innovative engineering projects.<br><br>⚡ My philosophy: Don't just make it work. Understand why it works, improve it, and engineer it better.
+## ⚡ About Me
 
+```text
+$ whoami
+Digvijay B | Computer Engineering Student
+
+$ cat interests.txt
+Backend Engineering | AI Engineering
+System Design | Developer Tooling
+
+$ cat current_project.txt
+RepoLens - Repository analysis toolkit
+Current focus: source discovery, metadata extraction and testing
+
+$ cat learning.txt
+Agentic AI | Cloud Computing | Software Architecture
+Data Structures & Algorithms
+
+$ cat opportunities.txt
+Open to internships and open-source collaborations
+
+$ echo "$PHILOSOPHY"
+Understand deeply. Build thoughtfully. Improve continuously.
+```
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/digvijayb07) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Digvijayb07) 
